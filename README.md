@@ -83,3 +83,7 @@ The code was written by Claude (Anthropic) Opus 5.6.
 The mod is made with the [Geode SDK](https://github.com/geode-sdk/geode), and the project setup is based on [Geode's mod template](https://github.com/geode-sdk/template-mods) (Boost Software License 1.0).
 
 This is an unofficial fan project. It isn't made or approved by RobTop Games or the Geode team.
+
+## License
+
+[MIT](LICENSE): you can use, change and share this, as long as you keep the copyright notice.
