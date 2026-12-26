@@ -1,0 +1,64 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "ojoat.steady-frames",
+	"name": "Steady Frames",
+	"version": "v1.0.0",
+	"developer": "ojoat",
+	"description": "Fewer slow frames in levels with lots of objects.",
+	"settings": {
+		"toggle-moves": {
+			"type": "keybind",
+			"name": "Toggle fast moves",
+			"description": "Runs move triggers faster, on several CPU cores. Starts on. Fast search and fast colors only work while this is on.",
+			"default": "F4",
+			"category": "gameplay"
+		},
+		"toggle-search": {
+			"type": "keybind",
+			"name": "Toggle fast search",
+			"description": "Finds the objects near the screen faster, on several CPU cores. Starts on.",
+			"default": "F5",
+			"category": "gameplay"
+		},
+		"toggle-delay": {
+			"type": "keybind",
+			"name": "Toggle delayed update",
+			"description": "Updates on-screen objects one frame after the physics, so the slowest frames get faster. Moving objects and colors can appear one frame late. Starts on.",
+			"default": "F6",
+			"category": "gameplay"
+		},
+		"toggle-colors": {
+			"type": "keybind",
+			"name": "Toggle fast colors",
+			"description": "Passes colors on to sprites faster. Starts off, because it made no clear difference in the game.",
+			"default": "F7",
+			"category": "gameplay"
+		},
+		"toggle-overlay": {
+			"type": "keybind",
+			"name": "Show or hide the performance overlay",
+			"description": "Shows frame rates and what takes the time while you play. Starts hidden.",
+			"default": "F8",
+			"category": "gameplay"
+		},
+		"toggle-logs": {
+			"type": "keybind",
+			"name": "Toggle performance logs",
+			"description": "Writes a performance summary to the log when you leave a level. Starts off.",
+			"default": "F9",
+			"category": "gameplay"
+		},
+		"check-search": {
+			"type": "bool",
+			"name": "Check the fast search",
+			"description": "For testing: uses the game's own search and logs any mistake the fast search would have made. Slower. Applies from the next level you open.",
+			"default": false
+		}
+	},
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
